@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+:root {
+  --spc-green: #30850f;
+  --spc-gold: #D4AF37;
+  --spc-light: #f5f5f5;
+}
